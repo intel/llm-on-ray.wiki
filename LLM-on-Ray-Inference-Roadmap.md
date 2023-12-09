@@ -2,26 +2,27 @@
 
 ## Tokenizer
 
-* [Refactor tokenizer: move tokenizer into Predictor by kira-lin · Pull Request #166 · intel-sandbox/llm-ray (github.com)](https://github.com/intel-sandbox/llm-ray/pull/166)
+* __Refactor tokenizer: move tokenizer into Predictor by kira-lin__
 
 ## Transformers
 
 ## IPEX
 
 ## DeepSpeed
-* [[Inference][Deepspeed] Make PredictDeployment Actor also a Deepspeed worker by kira-lin · Pull Request #125 · intel-sandbox/llm-ray (github.com)](https://github.com/intel-sandbox/llm-ray/pull/125)
-
+* __[Inference][Deepspeed] Make PredictDeployment Actor also a Deepspeed worker by kira-lin__
 ## vLLM
+* [[vLLM] Integrate vLLM for CPU](https://github.com/intel/llm-on-ray/issues/2)
 
 # Serving
 
 ## OpenAI REST API
-* [Support restful api by KepingYan · Pull Request #114 · intel-sandbox/llm-ray (github.com)](https://github.com/intel-sandbox/llm-ray/pull/114)
+* __Support restful api by KepingYan__
 
 ## HTTP Protocol
-
+* [[Serving] HTTP Protocol](https://github.com/intel/llm-on-ray/issues/1)
 # Model
 
-* StarCoder: [[Inference] Add Starcoder inference support by Deegue · Pull Request #155 · intel-sandbox/llm-ray (github.com)](https://github.com/intel-sandbox/llm-ray/pull/155)
+* StarCoder: __[Inference] Add Starcoder inference support by Deegue__
 
 # Benchmark
+* [[Benchmark] Add benchmark code for latency and throughtput](https://github.com/intel/llm-on-ray/issues/3)

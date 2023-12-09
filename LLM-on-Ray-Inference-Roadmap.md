@@ -13,6 +13,9 @@
 ## vLLM
 * [[vLLM] Integrate vLLM for CPU](https://github.com/intel/llm-on-ray/issues/2)
 
+## Hardware Support
+* [[Hardware Support] Intel Habana Gaudi/Gaudi2 Support](https://github.com/intel/llm-on-ray/issues/4)
+
 # Serving
 
 ## OpenAI REST API

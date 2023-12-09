@@ -1,4 +1,4 @@
 Welcome to the llm-on-ray wiki!
 
-[[llm-on-ray Inference Roadmap]]
+[[LLM-on-Ray Inference Roadmap]]
 

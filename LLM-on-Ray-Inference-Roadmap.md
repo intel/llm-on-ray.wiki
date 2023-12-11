@@ -10,8 +10,11 @@
 
 ## DeepSpeed
 * __[Inference][Deepspeed] Make PredictDeployment Actor also a Deepspeed worker by kira-lin__
+
 ## vLLM
 * [[vLLM] Integrate vLLM for CPU](https://github.com/intel/llm-on-ray/issues/2)
+
+## Quantization Support
 
 ## Hardware Support
 * [[Hardware Support] Intel Habana Gaudi/Gaudi2 Support](https://github.com/intel/llm-on-ray/issues/4)

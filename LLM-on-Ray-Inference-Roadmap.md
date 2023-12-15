@@ -1,6 +1,6 @@
 # Engine
 
-## Tokenizer
+## General
 
 * __Refactor tokenizer: move tokenizer into Predictor by kira-lin__
 
@@ -14,9 +14,10 @@
 ## vLLM
 * [[vLLM] Integrate vLLM for CPU](https://github.com/intel/llm-on-ray/issues/2)
 
-## Quantization Support
+## Quantization
+* Support popular quantization methods with various backends: bigdl-llm, itrex, llama.cpp etc.
 
-## Hardware Support
+## Hardware
 * [[Hardware Support] Intel Habana Gaudi/Gaudi2 Support](https://github.com/intel/llm-on-ray/issues/4)
 
 # Serving

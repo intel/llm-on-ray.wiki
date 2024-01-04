@@ -23,10 +23,10 @@
 # Serving
 
 ## OpenAI REST API
-* __Support restful api by KepingYan__
+* ~~[Support OpenAI protocol and REST API](https://github.com/intel/llm-on-ray/pull/18)~~
 
 ## HTTP Protocol
-* [[Serving] HTTP Protocol](https://github.com/intel/llm-on-ray/issues/1)
+* ~~[[Serving] HTTP Protocol](https://github.com/intel/llm-on-ray/issues/1)~~
 # Model
 
 * StarCoder: __[Inference] Add Starcoder inference support by Deegue__

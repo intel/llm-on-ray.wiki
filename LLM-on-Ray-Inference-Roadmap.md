@@ -2,17 +2,17 @@
 
 ## General
 
-* __Refactor tokenizer: move tokenizer into Predictor by kira-lin__
+* ~~Refactor tokenizer: move tokenizer into Predictor by kira-lin~~
 
 ## Transformers
 
 ## IPEX
 
 ## DeepSpeed
-* __[Inference][Deepspeed] Make PredictDeployment Actor also a Deepspeed worker by kira-lin__
+* ~~[Inference][Deepspeed] Make PredictDeployment Actor also a Deepspeed worker by kira-lin~~
 
 ## vLLM
-* [[vLLM] Integrate vLLM for CPU](https://github.com/intel/llm-on-ray/issues/2)
+* ~~[[vLLM] Integrate vLLM for CPU](https://github.com/intel/llm-on-ray/issues/2)~~
 
 ## Quantization
 * Support popular quantization methods with various backends: bigdl-llm, itrex, llama.cpp etc.
@@ -29,7 +29,7 @@
 * ~~[[Serving] HTTP Protocol](https://github.com/intel/llm-on-ray/issues/1)~~
 # Model
 
-* StarCoder: __[Inference] Add Starcoder inference support by Deegue__
+* ~~StarCoder: __[Inference] Add Starcoder inference support by Deegue__~~
 
 # Benchmark
-* [[Benchmark] Add benchmark code for latency and throughtput](https://github.com/intel/llm-on-ray/issues/3)
+* ~~[[Benchmark] Add benchmark code for latency and throughtput](https://github.com/intel/llm-on-ray/issues/3)~~
